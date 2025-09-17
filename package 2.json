@@ -1,0 +1,25 @@
+{
+  "name": "moonstarmail-backend",
+  "version": "1.0.0",
+  "description": "Backend for Moonstarmail waitlist",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "sqlite3": "^5.1.6",
+    "express-validator": "^7.0.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": ["email", "waitlist", "backend"],
+  "author": "Moonstarmail",
+  "license": "MIT"
+}
